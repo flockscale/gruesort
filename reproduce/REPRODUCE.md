@@ -24,7 +24,6 @@ cd reproduce
 mkdir -p cluster && cp <your private key> cluster/key
 export KEY_NAME=... SUBNET=subnet-... SG=sg-... PROFILE=... BUCKET=...
 export PACKAGE=https://github.com/flockscale/gruesort/archive/refs/tags/v0.1.0.tar.gz
-export PIP_ARGS="--find-links https://github.com/flockscale/gruesort/releases/expanded_assets/v0.1.0"
 
 DRY_RUN=1 ./aws.sh up                     # free: AWS checks the request and launches nothing
 ./aws.sh up                               # 40 workers and a control machine; charges start here

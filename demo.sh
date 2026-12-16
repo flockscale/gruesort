@@ -3,7 +3,6 @@
 # Installs into .venv here and nowhere else. Needs Python 3.11+ (with venv) and a C++ compiler.
 set -euo pipefail
 cd "$(dirname "$0")"
-WHEELS=${GRUE_WHEELS:-https://github.com/flockscale/gruesort/releases/expanded_assets/v0.1.0}  # where pip finds grue
 if [ ! -x .venv/bin/gruesort ]; then
   for py in ${PYTHON:-python3 python3.14 python3.13 python3.12 python3.11}; do
     "$py" -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null && break || py=
@@ -12,6 +11,6 @@ if [ ! -x .venv/bin/gruesort ]; then
   command -v c++ >/dev/null || { echo "A C++ compiler is needed: 'sudo apt install build-essential python3-dev' or 'xcode-select --install'" >&2; exit 1; }
   echo "installing gruesort and grue into $PWD/.venv"
   "$py" -m venv .venv
-  .venv/bin/pip install -q --disable-pip-version-check --find-links "$WHEELS" .
+  .venv/bin/pip install -q --disable-pip-version-check .
 fi
 exec .venv/bin/gruesort demo "$@"
