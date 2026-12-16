@@ -50,10 +50,10 @@ The scripts refuse an S3 prefix that already holds objects, and never delete any
 - `validate` prints `VALID` only if every output object was checked, order holds within and across all of them, and the
   record count, size and checksum equal the input's. The report includes the number of duplicate keys.
 
-| | Uniform (mean of 3) | Skewed |
+| | Uniform (median of 3) | Skewed |
 |---|---:|---:|
-| External time | 3,872 s | 5,494 s |
-| Cost per 100 TB | $74.79 | $103.93 |
+| External time | 3,903 s | 5,494 s |
+| Cost per 100 TB | $75.31 | $103.93 |
 
 ## How this differs from our runs
 

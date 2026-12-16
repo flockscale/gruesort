@@ -2,8 +2,8 @@
 
 [![demo](https://github.com/flockscale/gruesort/actions/workflows/demo.yml/badge.svg)](https://github.com/flockscale/gruesort/actions/workflows/demo.yml)
 
-The program we ran for CloudSort 2026. It sorts 100 TB from S3 to S3 on 40 AWS machines in 3,872 seconds for $74.79,
-the mean of three runs.
+The program we ran for CloudSort 2026. It sorts 100 TB from S3 to S3 on 40 AWS machines in 3,903 seconds for $75.31,
+the median of three runs.
 
 ## Built on Grue → [github.com/flockscale/grue](https://github.com/flockscale/grue)
 
@@ -74,8 +74,8 @@ before the control plane starts until every grue process has stopped.
 |---|---|---:|---:|
 | Run 1 | uniform | 3,791.966 | $73.37 |
 | Run 2 | uniform | 3,921.631 | $75.70 |
-| Run 3 | uniform | 3,902.931 | $75.31 |
-| **Mean of the three** | uniform | **3,872.176** | **$74.79** |
+| **Run 3 (median)** | uniform | **3,902.931** | **$75.31** |
+| Mean of the three | uniform | 3,872.176 | $74.79 |
 | Skewed | skewed (`gensort -s`) | 5,494.491 | $103.93 |
 
 All four outputs passed valsort, with the same record count and checksum as their input. These are our own
