@@ -1,7 +1,12 @@
 # gruesort
 
 The program we ran for CloudSort 2026. It sorts 100 TB from S3 to S3 on 40 AWS machines in 3,872 seconds for $74.79,
-the mean of three runs. It is written on [grue](https://github.com/flockscale/grue), a distributed runtime for Python.
+the mean of three runs.
+
+## Built on Grue → [github.com/flockscale/grue](https://github.com/flockscale/grue)
+
+Grue is our distributed runtime for Python, implemented in Rust. It runs the sort's tasks across the machines and moves
+the data between them.
 
 ## Try it on your machine
 
