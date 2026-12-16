@@ -1,0 +1,7 @@
+include src/gsortlib/kernel.hpp src/gsortlib/gsortlib.pyx
+graft reproduce
+graft tests
+prune reproduce/cluster
+prune reproduce/runs
+global-exclude *.py[cod] *.so __pycache__
+exclude src/gsortlib/gsortlib.cpp

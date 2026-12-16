@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+*.so
+build/
+dist/
+.venv/
+src/gsortlib/*.cpp
+reproduce/cluster/
+reproduce/runs/

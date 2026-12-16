@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77", "Cython>=3.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gruesort"
+version = "0.1.0"
+description = "Our CloudSort 2026 program: an S3-to-S3 external sort written on grue"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "grue==0.1.0",
+    "boto3>=1.36",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+
+[project.scripts]
+gruesort = "gruesort.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gsortlib = ["*.pyx", "*.hpp"]
