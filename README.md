@@ -1,5 +1,7 @@
 # gruesort
 
+[![demo](https://github.com/flockscale/gruesort/actions/workflows/demo.yml/badge.svg)](https://github.com/flockscale/gruesort/actions/workflows/demo.yml)
+
 The program we ran for CloudSort 2026. It sorts 100 TB from S3 to S3 on 40 AWS machines in 3,872 seconds for $74.79,
 the mean of three runs.
 
